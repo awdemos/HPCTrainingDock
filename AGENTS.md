@@ -85,3 +85,7 @@ You **must** pass `--admin-password`; the script errors if it is omitted.
 - Adding ML frameworks: `extras/Dockerfile`
 - Bare-metal install logic: `bare_system/main_setup.sh`
 - Examples/worked recipes: `Examples.md`
+
+## CI policy
+
+Never use GitHub Actions in this project. Do not create or commit `.github/workflows/` files, ever. If automation is needed, run it locally.
